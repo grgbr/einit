@@ -151,7 +151,7 @@ tinit_create_mqueue(const struct elog_mqueue_conf * conf)
 		goto close;
 	}
 
-	log = elog_create_mqueue_bymqd(mqd, conf);
+	log = (struct elog *)elog_create_mqueue_bymqd(mqd, conf);
 	if (!log) {
 		err = -errno;
 

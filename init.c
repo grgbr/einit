@@ -9,6 +9,7 @@
 #include <utils/path.h>
 #include <utils/signal.h>
 #include <utils/string.h>
+#include <utils/timer.h>
 #include <stdlib.h>
 #include <unistd.h>
 #include <fcntl.h>
